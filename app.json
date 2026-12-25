@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "TH02 Course API",
+    "slug": "th02-course-api",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#2563EB"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#2563EB"
+      },
+      "package": "com.sam79vs.th02courseapi"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
